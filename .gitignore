@@ -1,0 +1,25 @@
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*~
+
+# Logs
+*.log
+
+# Environment / secrets
+.env
+.env.*
+
+# PHP / dependency dirs (if added later)
+/vendor/
+node_modules/
+
+# Temp
+*.tmp
+*.bak
